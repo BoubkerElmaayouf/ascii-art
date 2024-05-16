@@ -18,7 +18,7 @@
     margin: 0;
     padding: 0;
     background-color: #f4f4f4;
-    background-image: url(./img/giphy3.gif);
+    background-image: url(giphy3.gif);
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -198,14 +198,14 @@ button:hover{
             <form action="index" method="POST">
                 <div class="content">
                     <div class="selection">
-                    <input type="radio" class="radio_buttons" name="options" id="standard" value="Standard">
+                    <input type="radio" class="radio_buttons" name="options" id="standard" value="standard">
                     <label for="standard" class="lables">Standard</label>
-                    <input type="radio" class="radio_buttons" name="options" id="shadow" value="Shadow">
+                    <input type="radio" class="radio_buttons" name="options" id="shadow" value="shadow">
                     <label for="shadow" class="lables">Shadow</label>
-                    <input type="radio" class="radio_buttons" name="options" id="thinkertoy" value="Thinkertoy">
+                    <input type="radio" class="radio_buttons" name="options" id="thinkertoy" value="thinkertoy">
                     <label for="thinkertoy" class="lables">Thinkertoy</label>
                     </div>
-                    <textarea  placeholder="Please put your input here" id="input" name="input"></textarea>
+                    <textarea  placeholder="Please put your input here" id="input" name="input">{{.Input}}</textarea>
                     <input class="ss" type="submit" value="generate"></input>
                 </div>
                 <div class="output">
