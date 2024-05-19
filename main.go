@@ -10,33 +10,34 @@ import (
 
 var tpl *template.Template
 
-// var tpl2 *template.Template
-
 func init() {
 	tpl = template.Must(template.ParseGlob("template/*.html"))
-	// tpl2 = template.Must(template.ParseGlob("template/img*/*.gif"))
 }
 
 func main() {
 	fs := http.FileServer(http.Dir("static"))
-    http.Handle("/static/", http.StripPrefix("/static/", fs))
+	http.Handle("/static/", http.StripPrefix("/static/", fs))
 
-    http.HandleFunc("/", index)
-    http.HandleFunc("/index", generateHandler)
+	http.HandleFunc("/", index)
+	http.HandleFunc("/index", generateHandler)
+	http.HandleFunc("/about", about)
 
-    log.Println("Server started on http://localhost:8080")
-    if err := http.ListenAndServe(":8080", nil); err != nil {
-        log.Fatal("Server failed:", err)
-    }
+	log.Println("Server started on http://localhost:8080")
+	if err := http.ListenAndServe(":8080", nil); err != nil {
+		log.Fatal("Server failed:", err)
+	}
 }
 
 func index(w http.ResponseWriter, r *http.Request) {
-	// http.ServeFile(w, r, "template/index.html")
 	tpl.ExecuteTemplate(w, "index.html", nil)
 }
 
+func about(w http.ResponseWriter, r *http.Request) {
+	tpl.ExecuteTemplate(w, "about.html", nil)
+}
+
 func generateHandler(w http.ResponseWriter, r *http.Request) {
-	if r.Method != "POST" {
+	if r.Method != "GET" {
 		http.Redirect(w, r, "/", http.StatusSeeOther)
 		return
 	}
@@ -68,7 +69,6 @@ func generateHandler(w http.ResponseWriter, r *http.Request) {
 		Output: result,
 	}
 	tpl.ExecuteTemplate(w, "index.html", data)
-	// tpl2.ExecuteTemplate(w,"index.html", data)
 }
 
 func generateASCIIArt(splittedArg, lines []string) string {
@@ -78,7 +78,6 @@ func generateASCIIArt(splittedArg, lines []string) string {
 			for i := 1; i <= 8; i++ {
 				for _, char := range line {
 					if int(char)-32 < 0 || int(char)-32 > 127 {
-						// result.WriteString("Invalid ASCII value: " + string(char))
 						continue
 					} else {
 						result.WriteString(findLine(lines, char, i))
