@@ -4,7 +4,9 @@
 Ascii-Art-Web is a web server application that allows users to convert text into ASCII art using various banners. The project extends the functionality of the original ascii-art project by providing a web-based graphical user interface (GUI) for easier interaction.
 
 ## Authors
-- [Your Name]
+- [belmaayo]
+- [yaouzzdou]
+- [mfadil]
 
 ## Usage
 
@@ -53,8 +55,3 @@ On a new page (/ascii-art route).
 On the same home page by appending the result.
 Allowed Packages
 Only standard Go packages are allowed.
-
-## Authors:
-belmaayo: boubkerelmaayouf@gmail.com
-mfadil: fadil@gmail.com
-yaouzzdo: yassine@gmail.com
