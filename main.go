@@ -22,13 +22,46 @@ func main() {
 	http.HandleFunc("/index", generateHandler)
 	http.HandleFunc("/about", about)
 
+	// Use a custom handler for 404
+	http.HandleFunc("/404", notFound)
+
+	// Wrap the default multiplexer with a custom NotFound handler
+	mux := http.NewServeMux()
+	mux.Handle("/", http.HandlerFunc(index))
+	mux.Handle("/index", http.HandlerFunc(generateHandler))
+	mux.Handle("/about", http.HandlerFunc(about))
+	mux.Handle("/static/", http.StripPrefix("/static/", fs))
+	mux.Handle("/404", http.HandlerFunc(notFound))
+
 	log.Println("Server started on http://localhost:8080")
-	if err := http.ListenAndServe(":8080", nil); err != nil {
+	if err := http.ListenAndServe(":8080", custom404Handler(mux)); err != nil {
 		log.Fatal("Server failed:", err)
 	}
 }
 
+// custom404Handler wraps an http.Handler and provides custom 404 handling
+func custom404Handler(next http.Handler) http.Handler {
+	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		// Delegate to the default mux
+		next.ServeHTTP(w, r)
+		// Check if the response status is 404, if so, render the 404 page
+		if r.URL.Path != "/" && w.Header().Get("Content-Type") == "" {
+			w.WriteHeader(http.StatusNotFound)
+			tpl.ExecuteTemplate(w, "404.html", nil)
+		}
+	})
+}
+
+func notFound(w http.ResponseWriter, r *http.Request) {
+	w.WriteHeader(http.StatusNotFound)
+	tpl.ExecuteTemplate(w, "404.html", nil)
+}
+
 func index(w http.ResponseWriter, r *http.Request) {
+	if r.URL.Path != "/" {
+		http.Redirect(w, r, "/404", http.StatusSeeOther)
+		return
+	}
 	tpl.ExecuteTemplate(w, "index.html", nil)
 }
 
@@ -37,12 +70,17 @@ func about(w http.ResponseWriter, r *http.Request) {
 }
 
 func generateHandler(w http.ResponseWriter, r *http.Request) {
-	if r.Method != "POST" {
-		http.Redirect(w, r, "/", http.StatusSeeOther)
+	if r.Method != "GET" {
+		http.Error(w, "Bad Request: Only POST method is allowed", http.StatusBadRequest)
 		return
 	}
 
-	r.ParseForm()
+	err := r.ParseForm()
+	if err != nil {
+		http.Error(w, "Bad Request: Unable to parse form", http.StatusBadRequest)
+		return
+	}
+
 	input := r.FormValue("input")
 	option := r.FormValue("options")
 	if option == "" {
@@ -51,7 +89,7 @@ func generateHandler(w http.ResponseWriter, r *http.Request) {
 
 	fileContent, err := os.ReadFile("banners/" + option + ".txt")
 	if err != nil {
-		http.Error(w, "Error reading file: "+err.Error(), http.StatusInternalServerError)
+		http.Error(w, "Internal Server Error: Error reading file", http.StatusInternalServerError)
 		return
 	}
 
@@ -68,11 +106,14 @@ func generateHandler(w http.ResponseWriter, r *http.Request) {
 		Input:  input,
 		Output: result,
 	}
-	tpl.ExecuteTemplate(w, "index.html", data)
+	err = tpl.ExecuteTemplate(w, "index.html", data)
+	if err != nil {
+		http.Error(w, "Internal Server Error: Error executing template", http.StatusInternalServerError)
+	}
 }
 
 func generateASCIIArt(splittedArg, lines []string) string {
-	var result strings.Builder
+	result := ""
 	for _, line := range splittedArg {
 		if line != "" {
 			for i := 1; i <= 8; i++ {
@@ -80,14 +121,14 @@ func generateASCIIArt(splittedArg, lines []string) string {
 					if int(char)-32 < 0 || int(char)-32 > 127 {
 						continue
 					} else {
-						result.WriteString(findLine(lines, char, i))
+						result += (findLine(lines, char, i))
 					}
 				}
-				result.WriteString("\n")
+				result += "\n" 
 			}
 		}
 	}
-	return result.String()
+	return result
 }
 
 func findLine(lines []string, char rune, pos int) string {
