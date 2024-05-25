@@ -47,7 +47,7 @@ func custom404Handler(next http.Handler) http.Handler {
 		// Check if the response status is 404, if so, render the 404 page
 		if r.URL.Path != "/" && w.Header().Get("Content-Type") == "" {
 			w.WriteHeader(http.StatusNotFound)
-			tpl.ExecuteTemplate(w, "404.html", nil)
+			// tpl.ExecuteTemplate(w, "404.html", nil)
 		}
 	})
 }

@@ -5,6 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
     <link rel="icon" type="image/png" sizes="16x16" href="/static/img/favicon-16x16.png">
     <title>ASCII ART WEB</title>
 </head>
@@ -16,7 +19,7 @@
         }
 
         body {
-            font-family: 'Poppins', sans-serif;
+            font-family: "IBM Plex Mono", monospace;
             margin: 0;
             padding: 0;
             background-image: url(static/img/02-trame.svg);
@@ -143,7 +146,7 @@
             font-weight: 600;
             margin: 4px 2px;
             cursor: pointer;
-            border-radius: 6px;
+            border-radius: 4px;
             transition-duration: 0.4s;
             margin-bottom: 20px;
             transition: all 1s;
@@ -162,9 +165,8 @@
             font-weight: 600;
             margin: 4px 2px;
             cursor: pointer;
-            border-radius: 6px;
+            border-radius: 4px;
             transition-duration: 0.4s;
-            margin-top: -10px;
             transition: all 1s;
             text-transform: uppercase;
         }
@@ -206,7 +208,12 @@
             text-transform: uppercase;
             transition: all 0.3s ease;
         }
-
+        #output-text{
+                width: 98%;
+                font-size: 14px;
+                overflow-x: auto;
+                overflow-y: auto;
+            }
         .radio-button__custom {
             position: absolute;
             top: 0;
@@ -274,16 +281,17 @@
         .footer-section a {
             color: #ccc;
             text-decoration: none;
-            line-height: 1.6;
+            /* line-height: 1.6; */
         }
 
         .footer-section #about_btn {
-            border-radius: 10px;
+            border-radius: 5px;
             padding: 10px 20px 10px 20px;
             background-color: rgb(76, 139, 245);
             font-size: 15px;
             font-weight: 600;
             transition: all 1s;
+            color: white;
         }
 
         .footer-section #about_btn:hover {
@@ -304,7 +312,7 @@
             font-size: 0.7em;
         }
         /*  media query for small devices */
-        @media only screen and (-webkit-min-device-pixel-ratio: 1) {
+        @media only screen and (max-width: 767px) {
             header h2{
                 font-size: 1.1rem;
             }
@@ -349,7 +357,8 @@
                 width: 15px;
                 height: 15px;
             }
-         }
+    }
+
     </style>
     <header>
         <a href="https://learn.zone01oujda.ma/" target="_blank"><img src="/static/img/logo.png"
@@ -419,9 +428,9 @@
             <div class="footer-section">
                 <h3>Contact Us</h3>
                 <p>Email: boubkerelmaayouf@gmail.com</p>
-                <p>Email: boubkerelmaayouf@gmail.com</p>
-                <p>Email: boubkerelmaayouf@gmail.com</p>
-                <a href="https://learn.zone01oujda.ma/" target="_blank"><img src="/static/img/logo.png" alt=""></a>
+                <p>Email: yassineouzddou@gmail.com</p>
+                <p>Email: mohamedfadil@gmail.com</p>
+                <a class="aboutbtn" href="https://learn.zone01oujda.ma/" target="_blank"><img src="/static/img/logo.png" alt=""></a>
             </div>
         </div>
         <div class="footer-bottom">
