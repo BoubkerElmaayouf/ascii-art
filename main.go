@@ -21,6 +21,7 @@ func main() {
 	http.HandleFunc("/", index)
 	http.HandleFunc("/index", generateHandler)
 	http.HandleFunc("/about", about)
+	http.HandleFunc("/usage", usage)
 
 	// Use a custom handler for 404
 	http.HandleFunc("/404", notFound)
@@ -30,26 +31,12 @@ func main() {
 	mux.Handle("/", http.HandlerFunc(index))
 	mux.Handle("/index", http.HandlerFunc(generateHandler))
 	mux.Handle("/about", http.HandlerFunc(about))
+	
 	mux.Handle("/static/", http.StripPrefix("/static/", fs))
 	mux.Handle("/404", http.HandlerFunc(notFound))
 
 	log.Println("Server started on http://localhost:8080")
-	if err := http.ListenAndServe(":8080", custom404Handler(mux)); err != nil {
-		log.Fatal("Server failed:", err)
-	}
-}
-
-// custom404Handler wraps an http.Handler and provides custom 404 handling
-func custom404Handler(next http.Handler) http.Handler {
-	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
-		// Delegate to the default mux
-		next.ServeHTTP(w, r)
-		// Check if the response status is 404, if so, render the 404 page
-		if r.URL.Path != "/" && w.Header().Get("Content-Type") == "" {
-			w.WriteHeader(http.StatusNotFound)
-			// tpl.ExecuteTemplate(w, "404.html", nil)
-		}
-	})
+	http.ListenAndServe(":8080", nil)
 }
 
 func notFound(w http.ResponseWriter, r *http.Request) {
@@ -67,6 +54,10 @@ func index(w http.ResponseWriter, r *http.Request) {
 
 func about(w http.ResponseWriter, r *http.Request) {
 	tpl.ExecuteTemplate(w, "about.html", nil)
+}
+
+func usage(w http.ResponseWriter, r *http.Request) {
+	tpl.ExecuteTemplate(w, "usage.html", nil)
 }
 
 func generateHandler(w http.ResponseWriter, r *http.Request) {
@@ -124,7 +115,7 @@ func generateASCIIArt(splittedArg, lines []string) string {
 						result += (findLine(lines, char, i))
 					}
 				}
-				result += "\n" 
+				result += "\n"
 			}
 		}
 	}

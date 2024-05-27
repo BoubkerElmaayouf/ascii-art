@@ -313,7 +313,7 @@
             font-size: 0.7em;
         }
         /*  media query for small devices */
-        @media only screen and (max-width: 767px) {
+        @media (max-width: 767px) {
             header h2{
                 font-size: 1.1rem;
             }
@@ -333,7 +333,6 @@
                 margin-top: 20px;
                 /* padding-right: 100px; */
                 width: 35%;
-
             }
             #input{
                 margin-top: 20px;
@@ -359,7 +358,16 @@
                 height: 15px;
             }
     }
-
+    @media (max-width: 890px) {
+        #download_btn {
+            width: 15%;
+        }
+    }
+    @media (max-width: 428px) {
+    #download_btn {
+        width: 35%;
+    }
+    }
     </style>
     <header>
         <a href="https://learn.zone01oujda.ma/" target="_blank"><img src="/static/img/logo.png"
@@ -402,6 +410,7 @@
                         <textarea placeholder="Please put your input here" id="input"
                             name="input">{{.Input}}</textarea><br>
                         <input class="sub_btn" type="submit" value="Generate"></input>
+                        <a class="sub_btn" href="/usage">USAGE</a>
                         <div class="output_container">
                             <div class="output">
                                 <!-- <textarea placeholder="The output should be here <3" id="output-text" contenteditable="true"
@@ -411,7 +420,7 @@
                         </div>
                         <br>
                         <button class="features copy">Copy</button>
-                        <button class="features downloadbtn">Download</button> 
+                        <button id="download_btn" class="features downloadbtn">Download</button> 
                     </div>
                 </form>
             </div>
