@@ -1,253 +1,262 @@
 <!DOCTYPE html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- <link rel="stylesheet" href="/static/css/style.css"> -->
-    <link rel="icon" type="image/png" sizes="16x16" href="/static/img/favicon-16x16.png">
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="/static/img/favicon-16x16.png"
+    />
     <!-- poppin font -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
     <!--  font like the intra -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap"
+      rel="stylesheet"
+    />
     <title>About</title>
-</head>
+  </head>
 
-<body>
+  <body>
     <style>
-        html {
-            overflow-x: hidden;
-        }
+      html {
+        overflow-x: hidden;
+      }
 
-        body {
-            font-family: "IBM Plex Mono", monospace;
-            margin: 0;
-            padding: 0;
-            background-image: url(/static/img/02-trame.svg);
-            background-color: #1e1e1e;
-            background-position: center;
-            background-repeat: no-repeat;
-            background-size: cover;
-            height: 100vh;
-        }
+      body {
+        font-family: "IBM Plex Mono", monospace;
+        margin: 0;
+        padding: 0;
+        background-image: url(/static/img/02-trame.svg);
+        background-color: #1e1e1e;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        height: 100vh;
+      }
 
-        /* changing the scroll bar appearence */
-        ::-webkit-scrollbar {
-            width: 10px;
-        }
+      /* changing the scroll bar appearence */
+      ::-webkit-scrollbar {
+        width: 10px;
+      }
 
-        ::-webkit-scrollbar-track {
-            background: #262626;
-        }
+      ::-webkit-scrollbar-track {
+        background: #262626;
+      }
 
-        ::-webkit-scrollbar-thumb {
-            background: #4c7097;
-            border-radius: 6px;
-        }
+      ::-webkit-scrollbar-thumb {
+        background: #4c7097;
+        border-radius: 6px;
+      }
 
-        ::-webkit-scrollbar-thumb:hover {
-            background: #8fb2d8;
-        }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #8fb2d8;
+      }
 
-        header {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-        }
+      header {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+      }
 
-        header img {
-            margin-top: 35px;
-            height: 40px;
-        }
+      header img {
+        margin-top: 35px;
+        height: 40px;
+      }
 
-        header h2 {
-            margin-top: 50px;
-            margin-left: 20px;
-            color: #8fb2d8;
-            font-size: 1.2rem;
-        }
+      header h2 {
+        margin-top: 50px;
+        margin-left: 20px;
+        color: #8fb2d8;
+        font-size: 1.2rem;
+      }
 
-        .hero {
-            margin-top: 50px;
-            display: flex;
-            justify-content: space-evenly;
-            align-items: center;
-            gap: 10px;
-        }
+      .hero {
+        margin-top: 50px;
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        gap: 10px;
+      }
 
-        .card {
-            width: 380px;
-            height: 470px;
-            background: rgb(38, 38, 38);
-            box-shadow: 7px 5px 10px rgba(0, 0, 0, 0.333);
-            border-radius: 10px;
-        }
+      .card {
+        width: 380px;
+        height: 470px;
+        background: rgb(38, 38, 38);
+        box-shadow: 7px 5px 10px rgba(0, 0, 0, 0.333);
+        border-radius: 10px;
+      }
 
-        .imge {
-            height: 130px;
-            background-color: #8fb2d8;
-            border-radius: 10px 10px 0 0;
+      .imge {
+        height: 130px;
+        background-color: #8fb2d8;
+        border-radius: 10px 10px 0 0;
+      }
 
-        }
+      .imge .Usericon {
+        /* background-color: #414141; */
+        transform: translateX(10px) translateY(10px);
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        background-image: url(/static/img/belmaayopf-removebg-preview.png);
+        background-image: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        border: 2px dashed #4c7097;
+      }
 
-        .imge .Usericon {
-            /* background-color: #414141; */
-            transform: translateX(10px) translateY(10px);
-            width: 100px;
-            height: 100px;
-            border-radius: 50%;
-            background-image: url(/static/img/belmaayopf-removebg-preview.png);
-            background-image: cover;
-            background-position: center;
-            background-repeat: no-repeat;
-            background-size: cover;
-            border: 2px dashed #4c7097;
-        }
+      .imge .Usericon2 {
+        /* background-color: #414141; */
+        transform: translateX(10px) translateY(10px);
+        background-image: url(/static/img/yaouzddou-removebg-preview.png);
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        background-image: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        border: 2px dashed #4c7097;
+      }
 
-        .imge .Usericon2 {
-            /* background-color: #414141; */
-            transform: translateX(10px) translateY(10px);
-            background-image: url(/static/img/yaouzddou-removebg-preview.png);
-            width: 100px;
-            height: 100px;
-            border-radius: 50%;
-            background-image: cover;
-            background-position: center;
-            background-repeat: no-repeat;
-            background-size: cover;
-            border: 2px dashed #4c7097;
-        }
+      .imge .Usericon3 {
+        /* background-color: #414141; */
+        transform: translateX(10px) translateY(10px);
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        background-image: url(/static/img/mfadil-removebg-preview.png);
+        background-image: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        border: 2px dashed #4c7097;
+      }
 
-        .imge .Usericon3 {
-            /* background-color: #414141; */
-            transform: translateX(10px) translateY(10px);
-            width: 100px;
-            height: 100px;
-            border-radius: 50%;
-            background-image: url(/static/img/mfadil-removebg-preview.png);
-            background-image: cover;
-            background-position: center;
-            background-repeat: no-repeat;
-            background-size: cover;
-            border: 2px dashed #4c7097;
-        }
+      .imge .UserName {
+        background-color: #414141;
+        width: 120px;
+        height: 30px;
+        border-width: 10px;
+        border-radius: 5px;
+        border-color: #262626;
+        color: #8fb2d8;
+        padding-left: 5px;
+        margin-top: -25px;
+        margin-left: 50px;
+        font-size: 18px;
+        font-weight: bold;
+        border: 2px dashed #8fb2d8;
+        transform: translateX(70px) translateY(-35px);
+      }
 
-        .imge .UserName {
-            background-color: #414141;
-            width: 120px;
-            height: 30px;
-            border-width: 10px;
-            border-radius: 5px;
-            border-color: #262626;
-            color: #8fb2d8;
-            padding-left: 5px;
-            margin-top: -25px;
-            margin-left: 50px;
-            font-size: 18px;
-            font-weight: bold;
-            border: 2px dashed #8fb2d8;
-            transform: translateX(70px) translateY(-35px);
-        }
+      .imge .Id {
+        background-color: #414141;
+        width: 200px;
+        height: 30px;
+        border-width: 10px;
+        border-radius: 5px;
+        border-color: #262626;
+        color: #8fb2d8;
+        font-size: 17px;
+        font-weight: bold;
+        transform: translateX(70px) translateY(-25px);
+        margin-left: 80px;
+        padding-left: 10px;
+        padding-top: 5px;
+        height: 40px;
+        border: 2px dashed #8fb2d8;
+        border-radius: 10px;
+      }
 
-        .imge .Id {
-            background-color: #414141;
-            width: 200px;
-            height: 30px;
-            border-width: 10px;
-            border-radius: 5px;
-            border-color: #262626;
-            color: #8fb2d8;
-            font-size: 17px;
-            font-weight: bold;
-            transform: translateX(70px) translateY(-25px);
-            margin-left: 80px;
-            padding-left: 10px;
-            padding-top: 5px;
-            height: 40px;
-            border: 2px dashed #8fb2d8;
-            border-radius: 10px;
-        }
+      .Description {
+        border-color: #141414;
+        background-color: #414141;
+        transform: translate(5px, 6px);
+        width: 370px;
+        height: 260px;
+        border-radius: 5px;
+        margin-top: -10px;
+        letter-spacing: 1px;
+        /* border: 1px solid #4c7097; */
+      }
 
-        .Description {
-            border-color: #141414;
-            background-color: #414141;
-            transform: translate(5px, 6px);
-            width: 370px;
-            height: 260px;
-            border-radius: 5px;
-            margin-top: -10px;
-            letter-spacing: 1px;
-            /* border: 1px solid #4c7097; */
-        }
+      .Description-para {
+        padding: 20px;
+        color: #8fb2d8;
+        font-size: 18px;
+        border: 2px dashed #8fb2d8;
+        border-radius: 10px;
+      }
 
-        .Description-para {
-            padding: 20px;
-            color: #8fb2d8;
-            font-size: 18px;
-            border: 2px dashed #8fb2d8;
-            border-radius: 10px;
-        }
+      /*______Social Media______*/
+      .social-media:before {
+        content: " ";
+        display: block;
+        width: 100%;
+        height: 4px;
+        transform: translatey(10px);
+        margin-top: 3px;
+        background: #414141;
+      }
 
-        /*______Social Media______*/
-        .social-media:before {
-            content: " ";
-            display: block;
-            width: 100%;
-            height: 4px;
-            transform: translatey(10px);
-            margin-top: 3px;
-            background: #414141;
-        }
+      .social-media a {
+        margin-right: 15px;
+        text-decoration: none;
+        color: inherit;
+      }
 
-        .social-media a {
-            margin-right: 15px;
-            text-decoration: none;
-            color: inherit;
-        }
+      .social-media a:last-child {
+        margin-right: 0;
+      }
 
-        .social-media a:last-child {
-            margin-right: 0;
-        }
+      .social-media a svg {
+        margin-top: -5px;
+        color: #8fb2d8;
+        transform: translatex(100px) translateY(30px);
+        width: 25px;
+        fill: currentColor;
+      }
+      /* about section */
+      .about_all {
+        max-width: 95%;
+        margin: 0 auto;
+        padding: 20px;
+        margin-top: 50px;
+      }
+      .about-content {
+        background-color: #262626;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 15px;
+        border-radius: 4px;
+      }
 
-        .social-media a svg {
-            margin-top: -5px;
-            color: #8fb2d8;
-            transform: translatex(100px) translateY(30px);
-            width: 25px;
-            fill: currentColor;
-        }
-        /* about section */
-        .about_all {
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 20px;
-            margin-top: 50px;
-        }
-        .about-content{
-            background-color: #262626;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-            padding: 15px;
-            border-radius: 4px;
-        }
-
-     .about-content h1 {
+      .about-content h1 {
         font-size: 24px;
         margin-bottom: 10px;
         color: #8fb2d8;
-    }
-     .about-content_para {
+      }
+      .about-content_para {
         font-size: 16px;
         line-height: 1.6;
         margin-bottom: 20px;
         color: white;
-    }
+      }
 
-    #about_btn {
+      #about_btn {
         display: inline-block;
         padding: 10px 20px;
         font-size: 1rem;
@@ -258,327 +267,333 @@
         text-decoration: none;
         border-radius: 5px;
         transition: background-color 0.3s ease;
-    }
+      }
 
-    #about_btn:hover {
-        background-color: #0056b3;
-    }
-          /* footer */
-         .footer {
-            position: absolute;
-            background-image: url(/static/img/02-trame.svg);
-            background-position: center;
-            background-repeat: no-repeat;
-            background-size: cover;
-            background-color: #333;
-            color: #fff;
-            padding: 20px 0;
-            text-align: center;
-            width: 100%;
-            margin-top: 100px;
-        }
+      #about_btn:hover {
+        background-color: #4c8bf5;
+      }
+      /* footer */
+      .footer {
+        position: absolute;
+        background-image: url(/static/img/02-trame.svg);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-color: #333;
+        color: #fff;
+        padding: 20px 0;
+        text-align: center;
+        width: 100%;
+        margin-top: 100px;
+      }
 
-        .footer-container {
-            display: flex;
-            justify-content: space-around;
-            flex-wrap: wrap;
-        }
+      .footer-container {
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+      }
 
-        .footer-section {
-            flex: 1;
-            margin: 20px;
-            min-width: 200px;
-        }
+      .footer-section {
+        flex: 1;
+        margin: 20px;
+        min-width: 200px;
+      }
 
-        .footer-section img {
-            height: 50px;
-        }
+      .footer-section img {
+        height: 50px;
+      }
 
-        .footer-section h3 {
-            margin-bottom: 10px;
-            font-size: 20px;
-        }
+      .footer-section h3 {
+        margin-bottom: 10px;
+        font-size: 20px;
+      }
 
-        .footer-section p,
-        .footer-section a {
-            color: #ccc;
-            text-decoration: none;
-            font-size: 15px;
-            /* line-height: 1.6; */
-        }
+      .footer-section p,
+      .footer-section a {
+        color: #ccc;
+        text-decoration: none;
+        font-size: 15px;
+      }
 
-        .footer-section #about_btn {
-            border-radius: 10px;
-            padding: 10px 20px 10px 20px;
-            background-color: rgb(76, 139, 245);
-            font-size: 15px;
-            font-weight: 600;
-            transition: all 1s;
-        }
+      .footer-section #about_btn {
+        border-radius: 10px;
+        padding: 10px 20px 10px 20px;
+        background-color: rgb(76, 139, 245);
+        font-size: 15px;
+        font-weight: 600;
+        transition: all 1s;
+      }
 
-        .footer-bottom {
-            border-top: 1px solid #444;
-            padding-top: 10px;
-            margin-top: 20px;
-        }
+      .footer-bottom {
+        border-top: 1px solid #444;
+        padding-top: 10px;
+        margin-top: 20px;
+      }
 
-        .footer-bottom p {
-            margin: 0;
-            font-size: 0.7rem;
+      .footer-bottom p {
+        margin: 0;
+        font-size: 0.7rem;
+      }
+
+      .cards_container {
+        display: flex;
+        gap: 100px;
+      }
+      @media (max-width: 768px) {
+        header h2 {
+          font-size: 18px;
         }
-         
-        .cards_container{
-            display: flex;
-            gap: 100px;
-        }
-        @media (max-width: 768px) {
-            /* .about_all{
-                width: 100%;
-                display: flex;
-                justify-content: center;
-            }
-            .about-content{
-                width: 100%;
-            } */
-            header h2 {
-                font-size: 18px;
-            }
         header a img {
-            width: 100px;
+          width: 100px;
         }
         .cards_container {
-            display: flex;
-            flex-direction: column;
+          display: flex;
+          flex-direction: column;
         }
-        .card{
-            margin-bottom: -40px;
+        .card {
+          margin-bottom: -40px;
         }
-        /* .about-content_para {
-            font-size: 18px;
-            font-weight: 500;
-            color: #8fb2d8;
-            padding: 25px;
-            text-align: left;
-        }
-        .about-content_sec{
-            flex-direction: column;
-        } */
-       }
-       @media (max-width: 800px) {
+      }
+      @media (max-width: 884px) {
         .cards_container {
-            display: flex;
-            flex-direction: column;
+          display: flex;
+          flex-direction: column;
         }
-       }
+      }
     </style>
 
     <header>
-        <a href="https://learn.zone01oujda.ma/" target="_blank"><img src="/static/img/logo.png" alt=""></a>
-        <h2>ASCII ART WEB ZONE 01</h2>
+      <a href="https://learn.zone01oujda.ma/" target="_blank"
+        ><img src="/static/img/logo.png" alt=""
+      /></a>
+      <h2>ASCII ART WEB ZONE 01</h2>
     </header>
     <div class="hero">
-        <div class="cards_container">
-            <div class="card">
-                <div class="imge">
-                    <div class="Usericon"></div>
-                    <p class="UserName">belmaayo</p>
-                    <p class="Id">Description</p>
-                </div>
-    
-                <div class="Description">
-                    <p class="Description-para">Hello, my name is Boubker Elmaayouf and im a student at zone01 oujda. im
-                        passionet about programing and coding in general. i enjoy making awsome webpages and solving
-                        problems. you can always Contact me if you want.</p>
-                </div>
-    
-                <div class="social-media">
-                    <a href="https://x.com/?lang=en">
-                        <svg 
-                        xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--!Font Awesome Free 6.5.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.--><path d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"/>
-                        </svg>
-                    </a>
-                    <a href="https://github.com/BoubkerElmaayouf" target="_blank">
-                        <svg xmlns="http://www.w3.org/2000/svg"
-                            viewBox="0 0 496 512"><!--!Font Awesome Free 6.5.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.-->
-                            <path
-                                d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3 .3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5 .3-6.2 2.3zm44.2-1.7c-2.9 .7-4.9 2.6-4.6 4.9 .3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3 .7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3 .3 2.9 2.3 3.9 1.6 1 3.6 .7 4.3-.7 .7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3 .7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3 .7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z" />
-                        </svg>
-                    </a>
-                    <a href="#" target="_blank">
-                        <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
-                            <path
-                                d="M504 256C504 119 393 8 256 8S8 119 8 256c0 123.78 90.69 226.38 209.25 245V327.69h-63V256h63v-54.64c0-62.15 37-96.48 93.67-96.48 27.14 0 55.52 4.84 55.52 4.84v61h-31.28c-30.8 0-40.41 19.12-40.41 38.73V256h68.78l-11 71.69h-57.78V501C413.31 482.38 504 379.78 504 256z">
-                            </path>
-                        </svg>
-                    </a>
-                    <a href="https://www.linkedin.com/in/boubker-elmaayouf-b88ab126a/?originalSubdomain=ma" target="_blank">
-                        <svg viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg">
-                            <path
-                                d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z">
-                            </path>
-                        </svg>
-                    </a>
-                </div>
-    
-            </div>
-            <div class="card">
-                <div class="imge">
-                    <div class="Usericon2" style="background-image: url(/static/img/yaouzddou-removebg-preview.png);"></div>
-                    <p class="UserName">yaouzddou</p>
-                    <p class="Id">Description</p>
-                </div>
-    
-                <div class="Description">
-                    <p class="Description-para">Hello, my name is Yassine Ouzddou and im a student at zone01 oujda. im
-                        passionet about programing and coding in general. i enjoy making awsome webpages and solving
-                        problems. you can always Contact me if you want.</p>
-                </div>
-    
-                <div class="social-media">
-                    <a href="https://x.com/?lang=enascii" target="_blank">
-                        <svg 
-                        xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--!Font Awesome Free 6.5.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.--><path d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"/>
-                        </svg>
-                    </a>
-                    <a href="https://github.com/oriax11" target="_blank">
-                        <svg xmlns="http://www.w3.org/2000/svg"
-                            viewBox="0 0 496 512"><!--!Font Awesome Free 6.5.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.-->
-                            <pathabout-content_sec
-                                d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3 .3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5 .3-6.2 2.3zm44.2-1.7c-2.9 .7-4.9 2.6-4.6 4.9 .3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3 .7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3 .3 2.9 2.3 3.9 1.6 1 3.6 .7 4.3-.7 .7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3 .7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3 .7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z" />
-                        </svg>
-                    </a>
-                    <a href="https://web.facebook.com/yassinouzddou" target="_blank">
-                        <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
-                            <path
-                                d="M504 256C504 119 393 8 256 8S8 119 8 256c0 123.78 90.69 226.38 209.25 245V327.69h-63V256h63v-54.64c0-62.15 37-96.48 93.67-96.48 27.14 0 55.52 4.84 55.52 4.84v61h-31.28c-30.8 0-40.41 19.12-40.41 38.73V256h68.78l-11 71.69h-57.78V501C413.31 482.38 504 379.78 504 256z">
-                            </path>
-                        </svg>
-                    </a>
-                    <a href="https://www.linkedin.com/in/yassin-ouzddou-13699818a/" target="_blank">
-                        <svg viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg">
-                            <path
-                                d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z">
-                            </path>
-                        </svg>
-                    </a>
-                </div>
-    
-            </div>
-            <div class="card">
-                <div class="imge">
-                    <div class="Usericon3"></div>
-                    <p class="UserName">mfadil</p>
-                    <p class="Id">Description</p>
-                </div>
-    
-                <div class="Description">
-                    <p class="Description-para">Hello, my name is Mohamed Fadil and im a student at zone01 oujda. im
-                        passionet about programing and coding in general. i enjoy making awsome webpages and solving
-                        problems. you can always Contact me if you want.</p>
-                </div>
-    
-                <div class="social-media">
-                    <a href="https://x.com/?lang=en" target="_blank">
-                        <svg 
-                        xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--!Font Awesome Free 6.5.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.--><path d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"/>
-                        </svg>
-                    </a>
-                    <a href="#" target="_blank">
-                        <svg xmlns="http://www.w3.org/2000/svg"
-                            viewBox="0 0 496 512"><!--!Font Awesome Free 6.5.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.-->
-                            <path
-                                d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3 .3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5 .3-6.2 2.3zm44.2-1.7c-2.9 .7-4.9 2.6-4.6 4.9 .3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3 .7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3 .3 2.9 2.3 3.9 1.6 1 3.6 .7 4.3-.7 .7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3 .7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3 .7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z" />
-                        </svg>
-                    </a>
-                    <a href="#" target="_blank">
-                        <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
-                            <path
-                                d="M504 256C504 119 393 8 256 8S8 119 8 256c0 123.78 90.69 226.38 209.25 245V327.69h-63V256h63v-54.64c0-62.15 37-96.48 93.67-96.48 27.14 0 55.52 4.84 55.52 4.84v61h-31.28c-30.8 0-40.41 19.12-40.41 38.73V256h68.78l-11 71.69h-57.78V501C413.31 482.38 504 379.78 504 256z">
-                            </path>
-                        </svg>
-                    </a>
-                    <a href="#" target="_blank">
-                        <svg viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg">
-                            <path
-                                d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z">
-                            </path>
-                        </svg>
-                    </a>
-                </div>
-            </div>
+      <div class="cards_container">
+        <div class="card">
+          <div class="imge">
+            <div class="Usericon"></div>
+            <p class="UserName">belmaayo</p>
+            <p class="Id">Description</p>
+          </div>
+
+          <div class="Description">
+            <p class="Description-para">
+              Hello, my name is Boubker Elmaayouf and im a student at zone01
+              oujda. im passionet about programing and coding in general. i
+              enjoy making awsome webpages and solving problems. you can always
+              Contact me if you want.
+            </p>
+          </div>
+
+          <div class="social-media">
+            <a href="https://x.com/?lang=en">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+                <!--!Font Awesome Free 6.5.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.-->
+                <path
+                  d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"
+                />
+              </svg>
+            </a>
+            <a href="https://github.com/BoubkerElmaayouf" target="_blank">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512">
+                <!--!Font Awesome Free 6.5.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.-->
+                <path
+                  d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3 .3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5 .3-6.2 2.3zm44.2-1.7c-2.9 .7-4.9 2.6-4.6 4.9 .3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3 .7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3 .3 2.9 2.3 3.9 1.6 1 3.6 .7 4.3-.7 .7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3 .7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3 .7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"
+                />
+              </svg>
+            </a>
+            <a href="#" target="_blank">
+              <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M504 256C504 119 393 8 256 8S8 119 8 256c0 123.78 90.69 226.38 209.25 245V327.69h-63V256h63v-54.64c0-62.15 37-96.48 93.67-96.48 27.14 0 55.52 4.84 55.52 4.84v61h-31.28c-30.8 0-40.41 19.12-40.41 38.73V256h68.78l-11 71.69h-57.78V501C413.31 482.38 504 379.78 504 256z"
+                ></path>
+              </svg>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/boubker-elmaayouf-b88ab126a/?originalSubdomain=ma"
+              target="_blank"
+            >
+              <svg viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"
+                ></path>
+              </svg>
+            </a>
+          </div>
         </div>
+        <div class="card">
+          <div class="imge">
+            <div
+              class="Usericon2"
+              style="
+                background-image: url(/static/img/yaouzddou-removebg-preview.png);
+              "
+            ></div>
+            <p class="UserName">yaouzddou</p>
+            <p class="Id">Description</p>
+          </div>
+
+          <div class="Description">
+            <p class="Description-para">
+              Hello, my name is Yassine Ouzddou and im a student at zone01
+              oujda. im passionet about programing and coding in general. i
+              enjoy making awsome webpages and solving problems. you can always
+              Contact me if you want.
+            </p>
+          </div>
+
+          <div class="social-media">
+            <a href="https://x.com/?lang=enascii" target="_blank">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+                <!--!Font Awesome Free 6.5.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.-->
+                <path
+                  d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"
+                />
+              </svg>
+            </a>
+            <a href="https://github.com/oriax11" target="_blank">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512">
+                <!--!Font Awesome Free 6.5.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.-->
+                <path
+                  d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3 .3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5 .3-6.2 2.3zm44.2-1.7c-2.9 .7-4.9 2.6-4.6 4.9 .3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3 .7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3 .3 2.9 2.3 3.9 1.6 1 3.6 .7 4.3-.7 .7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3 .7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3 .7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"
+                />
+              </svg>
+            </a>
+            <a href="https://web.facebook.com/yassinouzddou" target="_blank">
+              <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M504 256C504 119 393 8 256 8S8 119 8 256c0 123.78 90.69 226.38 209.25 245V327.69h-63V256h63v-54.64c0-62.15 37-96.48 93.67-96.48 27.14 0 55.52 4.84 55.52 4.84v61h-31.28c-30.8 0-40.41 19.12-40.41 38.73V256h68.78l-11 71.69h-57.78V501C413.31 482.38 504 379.78 504 256z"
+                ></path>
+              </svg>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/yassin-ouzddou-13699818a/"
+              target="_blank"
+            >
+              <svg viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"
+                ></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="card">
+          <div class="imge">
+            <div class="Usericon3"></div>
+            <p class="UserName">mfadil</p>
+            <p class="Id">Description</p>
+          </div>          
+
+          <div class="Description">
+            <p class="Description-para">
+              Hello, my name is Mohamed Fadil and im a student at zone01 oujda.
+              im passionet about programing and coding in general. i enjoy
+              making awsome webpages and solving problems. you can always
+              Contact me if you want.
+            </p>
+          </div>
+
+          <div class="social-media">   
+            <a href="https://x.com/?lang=en" target="_blank">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+                <!--!Font Awesome Free 6.5.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.-->
+                <path
+                  d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"
+                />
+              </svg>
+            </a>
+            <a href="#" target="_blank">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512">
+                <!--!Font Awesome Free 6.5.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.-->
+                <path
+                  d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3 .3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5 .3-6.2 2.3zm44.2-1.7c-2.9 .7-4.9 2.6-4.6 4.9 .3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3 .7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3 .3 2.9 2.3 3.9 1.6 1 3.6 .7 4.3-.7 .7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3 .7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3 .7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"
+                />
+              </svg>
+            </a>
+            <a href="#" target="_blank">
+              <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M504 256C504 119 393 8 256 8S8 119 8 256c0 123.78 90.69 226.38 209.25 245V327.69h-63V256h63v-54.64c0-62.15 37-96.48 93.67-96.48 27.14 0 55.52 4.84 55.52 4.84v61h-31.28c-30.8 0-40.41 19.12-40.41 38.73V256h68.78l-11 71.69h-57.78V501C413.31 482.38 504 379.78 504 256z"
+                ></path>
+              </svg>
+            </a>
+            <a href="#" target="_blank">
+              <svg viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"
+                ></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
     </div>
     <div class="about_all">
-        <div class="about-content">
-            <div class="about-content_sec">
-                <h1>About This Project</h1>
-                <p class="about-content_para"><b>ASCII ART</b> consists in creating and running a server, in which it will
-                    be possible to use a web GUI (graphical user interface) version of your last project, ascii-art.
-    
-                    Your webpage must allow the use of the different banners:
-    
-                    shadow
-                    standard
-                    thinkertoy
-                    Implement the following HTTP endpoints:
-    
-                    GET /: Sends HTML response, the main page.
-                    1.1. GET Tip: go templates to receive and display data from the server.
-    
-                    POST /ascii-art: that sends data to Go server (text and a banner)
-                    2.1. POST Tip: use form and other types of tags to make the post request.\
-    
-                    The way you display the result from the POST is up to you. What we recommend are one of the following :
-    
-                    Display the result in the route /ascii-art after the POST is completed. So going from the home page to
-                    another page.
-                    Or display the result of the POST in the home page. This way appending the results in the home page.
-                    The main page must have:
-    
-                    text input
-                    radio buttons, select object or anything else to switch between banners
-                    button, which sends a POST request to '/ascii-art' and outputs the result on the page.
-                    HTTP status code
-                    Your endpoints must return appropriate HTTP status codes.
-    
-                    OK (200), if everything went without errors.
-                    Not Found, if nothing is found, for example templates or banners.
-                    Bad Request, for incorrect requests.
-                    Internal Server Error, for unhandled errors.
-                    In the root project directory create a README.MD file with the following sections and contents:
-    
-                    Description
-                    Authors
-                    Usage: how to run
-                    Implementation details: algorithm
-                    Instructions
-                    HTTP server must be written in Go.
-                    HTML templates must be in the project root directory templates.
-                    The code must respect the good practices..</p>
-                    <a id="about_btn" href="/index">go back</a>
-            </div>
-    </div>
-   
+      <div class="about-content">
+        <div class="about-content_sec">
+          <h1>About This Project</h1>
+          <p class="about-content_para">
+            <b>ASCII ART</b> consists in creating and running a server, in which
+            it will be possible to use a web GUI (graphical user interface)
+            version of your last project, ascii-art. Your webpage must allow the
+            use of the different banners: shadow standard thinkertoy Implement
+            the following HTTP endpoints: GET /: Sends HTML response, the main
+            page. 1.1. GET Tip: go templates to receive and display data from
+            the server. POST /ascii-art: that sends data to Go server (text and
+            a banner) 2.1. POST Tip: use form and other types of tags to make
+            the post request.\ The way you display the result from the POST is
+            up to you. What we recommend are one of the following : Display the
+            result in the route /ascii-art after the POST is completed. So going
+            from the home page to another page. Or display the result of the
+            POST in the home page. This way appending the results in the home
+            page. The main page must have: text input radio buttons, select
+            object or anything else to switch between banners button, which
+            sends a POST request to '/ascii-art' and outputs the result on the
+            page. HTTP status code Your endpoints must return appropriate HTTP
+            status codes. OK (200), if everything went without errors. Not
+            Found, if nothing is found, for example templates or banners. Bad
+            Request, for incorrect requests. Internal Server Error, for
+            unhandled errors. In the root project directory create a README.MD
+            file with the following sections and contents: Description Authors
+            Usage: how to run Implementation details: algorithm Instructions
+            HTTP server must be written in Go. HTML templates must be in the
+            project root directory templates. The code must respect the good
+            practices..
+          </p>
+          <a id="about_btn" href="/index">go back</a>
+        </div>
+      </div>
     </div>
     <!-- the footer -->
     <footer class="footer">
-        <div class="footer-container">
-            <div class="footer-section">
-                <h3>ABOUT US</h3>
-                <p>Learn more about our project and mission to bring ASCII art to the web.</p>
-                <p style="color: #4c8bf5; font-size: 15px; text-transform: capitalize;">made with love by student in Zone01 Oujda</p>
-                <a href="https://learn.zone01oujda.ma/" target="_blank"><img src="/static/img/logo.png" alt=""></a>
-            </div>
-            <div class="footer-section">
-                <h3>CONTACT US BY EMAIL</h3>
-                <p>boubkerelmaayouf@gmail.com</p>
-                <p>yassineouzddou@gmail.com</p>
-                <p>fadil-eu2006@gmail.com</p>
-            </div>
+      <div class="footer-container">
+        <div class="footer-section">
+          <h3>ABOUT US</h3>
+          <p>
+            Learn more about our project and mission to bring ASCII art to the
+            web.
+          </p>
+          <p
+            style="color: #4c8bf5; font-size: 15px; text-transform: capitalize"
+          >
+            made with love by student in Zone01 Oujda
+          </p>
+          <a href="https://learn.zone01oujda.ma/" target="_blank"
+            ><img src="/static/img/logo.png" alt=""
+          /></a>
         </div>
-        <div class="footer-bottom">
-            <p>&copy; 2024 ASCII ART WEB. All rights reserved.</p>
+        <div class="footer-section">
+          <h3>CONTACT US BY EMAIL</h3>
+          <p>boubkerelmaayouf@gmail.com</p>
+          <p>yassineouzddou@gmail.com</p>
+          <p>fadil-eu2006@gmail.com</p>
         </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 ASCII ART WEB. All rights reserved.</p>
+      </div>
     </footer>
-</body>
+  </body>
 </html>

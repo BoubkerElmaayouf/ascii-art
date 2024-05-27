@@ -93,8 +93,10 @@ func generateHandler(w http.ResponseWriter, r *http.Request) {
 	data := struct {
 		Input  string
 		Output string
+		Option string
 	}{
 		Input:  input,
+		Option: option,
 		Output: result,
 	}
 	err = tpl.ExecuteTemplate(w, "index.html", data)
