@@ -89,7 +89,7 @@ func generateHandler(w http.ResponseWriter, r *http.Request) {
 	lines := strings.Split(str, "\n")
 	splittedArg := strings.Split(input, "\n")
 
-	result := generateASCIIArt(splittedArg, lines){{if eq .Option "standard"}}checked{{else}}{{end}}
+	result := generateASCIIArt(splittedArg, lines)
 	data := struct {
 		Input  string
 		Option string
