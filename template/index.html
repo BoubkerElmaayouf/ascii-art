@@ -381,7 +381,7 @@
                         <div class="radio-button-container">
                             <div class="radio-button">
                                 <input type="radio" class="radio-button__input" value="standard" id="radio1"
-                                    name="options" {{if eq .Option "standard"}}checked{{else}}{{end}}>
+                                    name="options" checked {{if eq .Option "standard"}}checked{{else}}{{end}}>
                                 <label class="radio-button__label" for="radio1">
                                     <span class="radio-button__custom"></span>
                                     Standard
@@ -389,7 +389,7 @@
                             </div>
                             <div class="radio-button">
                                 <input type="radio" class="radio-button__input" value="shadow" id="radio2"
-                                    name="options" {{if eq .Option "shadow"}}checked{{else}}{{end}}>
+                                    name="options"  {{if eq .Option "shadow"}}checked{{else}}{{end}}>
                                 <label class="radio-button__label" for="radio2">
                                     <span class="radio-button__custom"></span>
                                     Shadow
@@ -397,7 +397,7 @@
                             </div>
                             <div class="radio-button">
                                 <input type="radio" class="radio-button__input" value="thinkertoy" id="radio3"
-                                    name="options" {{if eq .Option "thinkertoy"}}checked{{else}}{{end}}>
+                                    name="options"  {{if eq .Option "thinkertoy"}}checked{{else}}{{end}}>
                                 <label class="radio-button__label" for="radio3">
                                     <span class="radio-button__custom"></span>
                                     Thinkertoy
@@ -405,7 +405,7 @@
                             </div>
                         </div>
                         <textarea placeholder="Please put your input here" id="input"
-                            name="input">{{.Input}}</textarea><br>
+                            name="input" required>{{.Input}}</textarea><br>
                         <input class="sub_btn" type="submit" value="Generate"></input>
                         <a class="sub_btn" href="/usage">USAGE</a>
                         <div class="output_container">

@@ -45,7 +45,7 @@ func notFound(w http.ResponseWriter, r *http.Request) {
 }
 
 func index(w http.ResponseWriter, r *http.Request) {
-	if r.URL.Path != "/" {
+	if r.URL.Path != "/" || r.Method != "GET"{
 		http.Redirect(w, r, "/404", http.StatusSeeOther)
 		return
 	}
@@ -89,11 +89,11 @@ func generateHandler(w http.ResponseWriter, r *http.Request) {
 	lines := strings.Split(str, "\n")
 	splittedArg := strings.Split(input, "\n")
 
-	result := generateASCIIArt(splittedArg, lines)
+	result := generateASCIIArt(splittedArg, lines){{if eq .Option "standard"}}checked{{else}}{{end}}
 	data := struct {
 		Input  string
-		Output string
 		Option string
+		Output string
 	}{
 		Input:  input,
 		Option: option,
