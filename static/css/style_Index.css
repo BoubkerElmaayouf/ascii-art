@@ -6,7 +6,7 @@ body {
     font-family: "IBM Plex Mono", monospace;
     margin: 0;
     padding: 0;
-    background-image: url(static/img/02-trame.svg);
+    background-image: url(../img/02-trame.svg);
     background-color: #1e1e1e;
     background-position: center;
     background-repeat: no-repeat;
