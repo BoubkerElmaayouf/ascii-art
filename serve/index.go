@@ -16,5 +16,15 @@ func Index(w http.ResponseWriter, r *http.Request) {
 		http.Redirect(w, r, "/404", http.StatusSeeOther)
 		return
 	}
-	tpl.ExecuteTemplate(w, "index.html", nil)
+	input := r.FormValue("input")
+	data := struct {
+		Input  string
+		Option string
+		Output string
+	}{
+		Input:  input,
+		Option: "",
+		Output: "",
+	}
+	tpl.ExecuteTemplate(w, "index.html", data)
 }
