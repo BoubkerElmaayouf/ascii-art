@@ -137,29 +137,7 @@ header h2 {
     transition: all 1s;
     text-transform: uppercase;
 }
-.features{
-    background-color: #4c8bf5;
-    border: none;
-    color: white;
-    width: 10%;
-    padding: 13px;
-    text-align: center;
-    text-decoration: none;
-    display: inline-block;
-    font-size: 15px;
-    font-weight: 600;
-    margin: 4px 2px;
-    cursor: pointer;
-    border-radius: 4px;
-    transition-duration: 0.4s;
-    transition: all 1s;
-    text-transform: uppercase;
-}
 
-.features:hover, .sub_btn:hover {
-    background-color: #4c8bb1;
-    box-shadow: 3px 3px 3px 3px rgba(76, 138, 245, 0.2);
-}
 
 .radio-button-container {
     display: flex;
@@ -309,11 +287,7 @@ header h2 {
         font-size: 1.2rem;
         margin-bottom:35px ;
     }
-    .features{
-        margin-top: 20px;
-        /* padding-right: 100px; */
-        width: 35%;
-    }
+   
     #input{
         margin-top: 20px;
         font-size: 14px;
@@ -337,14 +311,4 @@ header h2 {
         width: 15px;
         height: 15px;
     }
-}
-@media (max-width: 890px) {
-#download_btn {
-    width: 15%;
-}
-}
-@media (max-width: 428px) {
-#download_btn {
-width: 35%;
-}
 }
