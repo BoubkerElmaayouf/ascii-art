@@ -243,22 +243,6 @@ header h2 {
     /* line-height: 1.6; */
 }
 
-.footer-section #about_btn {
-    border-radius: 5px;
-    padding: 10px 20px 10px 20px;
-    background-color: rgb(76, 139, 245);
-    font-size: 15px;
-    font-weight: 600;
-    transition: all 1s;
-    color: white;
-}
-
-.footer-section #about_btn:hover {
-    background-color: #4c8bf5;
-    box-shadow: 3px 5px 14px 6px rgba(76, 139, 245, 0.52);
-    -webkit-box-shadow: 3px 5px 14px 6px rgba(76, 139, 245, 0.52);
-    -moz-box-shadow: 3px 5px 14px 6px rgba(76, 139, 245, 0.52);
-}
 
 .footer-bottom {
     border-top: 1px solid #444;
