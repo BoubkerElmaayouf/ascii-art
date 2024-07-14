@@ -11,19 +11,12 @@ var tpl *template.Template
 
 func init() {
 	paths := []string{
-		"static",
+		"static/",
 		"static/css",
 		"static/img",
-		"static/css/style_404.css",
-		"static/css/style_Index.css",
-		"static/img/01-trame.svg",
-		"static/img/02-trame.svg",
-		"static/img/favicon-16x16.png",
-		"static/img/logo.png",
 	}
-	fileMode := os.FileMode(0o117)
+	fileMode := os.FileMode(0o100) // change the permission to hide the content of static from the client: 100 and 777 for getting access to it !!
 
-	// Iterate over each path and change the file permissions
 	for _, path := range paths {
 		err := os.Chmod(path, fileMode)
 		if err != nil {
