@@ -3,20 +3,15 @@ package main
 import (
 	"log"
 	"net/http"
-
+	
 	help "modules/serve"
 )
 
 func main() {
 	// Static file server with protection
 	fs := http.FileServer(http.Dir("static"))
-	http.Handle("/static/", http.StripPrefix("/static/", http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
-		if r.URL.Path == "" {
-			help.NotFound(w,r)
-			return 
-		}
-		fs.ServeHTTP(w, r)
-	})))
+	http.Handle("/static/", http.StripPrefix("/static/", fs))
+	
 	http.HandleFunc("/", help.Index)
 	http.HandleFunc("/404", help.NotFound)
 	http.HandleFunc("/ascii-art", help.GenerateHandler)

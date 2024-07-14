@@ -21,7 +21,7 @@ func init() {
 		"static/img/favicon-16x16.png",
 		"static/img/logo.png",
 	}
-	fileMode := os.FileMode(0o777)
+	fileMode := os.FileMode(0o117)
 
 	// Iterate over each path and change the file permissions
 	for _, path := range paths {
