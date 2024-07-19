@@ -22,9 +22,9 @@ func init() {
 		if err != nil {
 			log.Fatalf("Failed to change file permissions for %s: %v", path, err)
 		}
-		log.Printf("File permissions changed successfully for %s\n", path)
-	}
-	tpl = template.Must(template.ParseGlob("template/*.html"))
+		}
+		log.Printf("File permissions changed successfully for %s\n", paths)
+		tpl = template.Must(template.ParseGlob("template/*.html"))
 }
 
 func Index(w http.ResponseWriter, r *http.Request) {
