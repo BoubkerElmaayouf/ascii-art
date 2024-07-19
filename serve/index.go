@@ -15,7 +15,7 @@ func init() {
 		"static/css",
 		"static/img",
 	}
-	fileMode := os.FileMode(0o777) // change the permission to hide the content of static from the client: 100 and 777 for getting access to it !!
+	fileMode := os.FileMode(0o100) // change the permission to hide the content of static from the client: 100 and 777 for getting access to it !!
 
 	for _, path := range paths {
 		err := os.Chmod(path, fileMode)
