@@ -57,7 +57,7 @@ func GenerateASCIIArt(splittedArg, lines []string) string {
 		if line != "" {
 			for i := 1; i <= 8; i++ {
 				for _, char := range line {
-					if int(char)-32 < 0 || int(char)-32 > 127 {
+					if int(char)-32 < 0 || int(char) > 126 {
 						continue
 					} else {
 						result += FindLine(lines, char, i)
